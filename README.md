@@ -8,19 +8,22 @@ This project performs an exploratory data analysis (EDA) on the Netflix Titles d
 
 # Key Questions Answered
 
-What is the ratio of movies to TV shows on the platform?
+Q1: What is the distribution of Movies vs. TV Shows on Netflix?
 
 
-What are the most common content ratings for shows?
+Q2: What is the percentage distribution of content ratings?
 
 
-What is the typical duration of movies on Netflix?
+Q3: What is the distribution of movie durations?
 
 
-How has the volume of content added to Netflix changed over the years?
+Q4: How has the number of shows released per year trended over time?
 
 
-Which countries are the top producers of content available on the platform?
+Q5: Which are the top 10 content-producing countries?
+
+
+Q6: How do the release trends of Movies and TV Shows compare over the years?
 
 # Tools and Libraries
 
